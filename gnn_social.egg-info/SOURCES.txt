@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+gnn_social.egg-info/PKG-INFO
+gnn_social.egg-info/SOURCES.txt
+gnn_social.egg-info/dependency_links.txt
+gnn_social.egg-info/requires.txt
+gnn_social.egg-info/top_level.txt
+gnnsocial/__init__.py
+gnnsocial/core.py
+tests/test_gnnsocial.py
